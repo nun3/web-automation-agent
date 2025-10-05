@@ -22,7 +22,7 @@
 
 ## 🎯 Sobre o Projeto
 
-Este projeto implementa automação web inteligente usando a biblioteca **Browser Use** combinada com modelos de IA (LLMs) para executar tarefas complexas em navegadores web de forma autônoma.
+Este projeto implementa automação web inteligente usando a biblioteca **Browser Use** (open source) combinada com modelos de IA (LLMs) para executar tarefas complexas em navegadores web de forma autônoma.
 
 ### Como Funciona
 
@@ -34,6 +34,7 @@ O Browser Use combina:
 ## ✨ Funcionalidades
 
 - ✅ **Automação Web Inteligente**: Execute tarefas complexas usando linguagem natural
+- ✅ **Biblioteca Browser Use**: Utiliza a ferramenta open source Browser Use
 - ✅ **Múltiplos Modelos de IA**: Suporte para OpenAI, Google Gemini, Anthropic Claude
 - ✅ **Navegação Automática**: O agente navega e interage com sites automaticamente
 - ✅ **Extração de Dados**: Capture informações de páginas web
@@ -256,16 +257,37 @@ Contribuições são bem-vindas! Para contribuir:
 
 ## 🛠️ Tecnologias Utilizadas
 
-- **[Browser Use](https://github.com/browser-use/browser-use)**: Framework de automação web com IA
-- **[Playwright](https://playwright.dev/)**: Automação de navegador
-- **[Python 3.11+](https://python.org)**: Linguagem de programação
+- **[Browser Use](https://github.com/browser-use/browser-use)** (Open Source): Framework de automação web com IA
+- **[Playwright](https://playwright.dev/)** (Open Source): Automação de navegador
+- **[Python 3.11+](https://python.org)** (Open Source): Linguagem de programação
 - **[OpenAI GPT](https://openai.com/)**: Modelo de IA (opcional)
 - **[Google Gemini](https://ai.google.dev/)**: Modelo de IA (opcional)
 - **[Anthropic Claude](https://anthropic.com/)**: Modelo de IA (opcional)
 
+## 🌟 Open Source
+
+Este projeto é **100% open source** e utiliza tecnologias abertas:
+
+- ✅ **Licença MIT**: Permite uso comercial e modificação
+- ✅ **Browser Use**: Framework open source para automação web
+- ✅ **Playwright**: Automação de navegador open source
+- ✅ **Python**: Linguagem de programação open source
+- ✅ **Contribuições**: Aceitamos pull requests e issues
+
 ## 📄 Licença
 
 Este projeto está licenciado sob a Licença MIT - veja o arquivo [LICENSE](LICENSE) para detalhes.
+
+### Sobre a Licença MIT
+
+A licença MIT é uma das licenças de código aberto mais permissivas, permitindo:
+- ✅ Uso comercial
+- ✅ Modificação
+- ✅ Distribuição
+- ✅ Uso privado
+- ✅ Sublicenciamento
+
+**Única restrição**: Manter o aviso de copyright e a licença nos arquivos.
 
 ## 🙏 Agradecimentos
 
