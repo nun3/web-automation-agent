@@ -1,10 +1,10 @@
-# 🤖 Browser Use - Automação Web com IA
+# 🤖 Web Automation Agent - Automação Web com IA
 
 [![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)](https://python.org)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Browser Use](https://img.shields.io/badge/Browser%20Use-Latest-orange.svg)](https://github.com/browser-use/browser-use)
 
-> **Automação web inteligente usando Inteligência Artificial para executar tarefas complexas no navegador automaticamente.**
+> **Automação web inteligente usando a biblioteca Browser Use com Inteligência Artificial para executar tarefas complexas no navegador automaticamente.**
 
 ## 📋 Índice
 
@@ -54,8 +54,8 @@ O Browser Use combina:
 ### 1. Clone o Repositório
 
 ```bash
-git clone https://github.com/seu-usuario/browser-use.git
-cd browser-use
+git clone https://github.com/seu-usuario/web-automation-agent.git
+cd web-automation-agent
 ```
 
 ### 2. Criar Ambiente Virtual
@@ -210,7 +210,7 @@ async def fill_forms():
 ## 📁 Estrutura do Projeto
 
 ```
-browser-use/
+web-automation-agent/
 ├── agente.py                 # Script principal do agente
 ├── .env                      # Variáveis de ambiente (não versionado)
 ├── .venv/                    # Ambiente virtual (não versionado)

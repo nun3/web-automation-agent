@@ -1,4 +1,4 @@
-# Browser Use - Dependências do Projeto
+# Web Automation Agent - Dependências do Projeto
 # Instalar com: pip install -r requirements.txt
 
 # Framework principal de automação web com IA
