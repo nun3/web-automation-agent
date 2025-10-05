@@ -1,11 +1,10 @@
-# 🤖 Web Automation Agent - Automação Inteligente para Automatizadores
+# 🤖 Web Automation Agent - Automação Web com IA
 
 [![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)](https://python.org)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Browser Use](https://img.shields.io/badge/Browser%20Use-Latest-orange.svg)](https://github.com/browser-use/browser-use)
-[![Automation](https://img.shields.io/badge/Automation-Ready-brightgreen.svg)](#)
 
-> **Automatize qualquer tarefa web com IA! Login, preenchimento de formulários, extração de dados, navegação complexa - tudo com comandos em linguagem natural. Perfeito para automatizadores, RPA e desenvolvedores que querem automação web inteligente.**
+> **Automação web inteligente usando a biblioteca Browser Use com Inteligência Artificial para executar tarefas complexas no navegador automaticamente.**
 
 ## 📋 Índice
 
@@ -23,45 +22,25 @@
 
 ## 🎯 Sobre o Projeto
 
-**Automatize qualquer site sem programar!** Este projeto combina **Inteligência Artificial** com automação web para executar tarefas complexas usando apenas comandos em linguagem natural. 
+Este projeto implementa automação web inteligente usando a biblioteca **Browser Use** (open source) combinada com modelos de IA (LLMs) para executar tarefas complexas em navegadores web de forma autônoma.
 
-### 🚀 Para Automatizadores
+### Como Funciona
 
-- **Zero Código**: Descreva a tarefa em português e execute
-- **Adaptável**: Funciona com qualquer site, mesmo com mudanças de layout
-- **Inteligente**: IA entende contexto e toma decisões automaticamente
-- **Robusto**: Sistema de retry e tratamento de erros
-- **Escalável**: Execute múltiplas automações simultaneamente
+O Browser Use combina:
+- **🧠 Inteligência Artificial** (LLMs) para interpretar tarefas em linguagem natural
+- **🎮 Automação de Navegador** (Playwright) para controlar ações no navegador
+- **🔄 Sistema de Loop** que analisa, planeja e executa ações automaticamente
 
-### 🔧 Como Funciona
+## ✨ Funcionalidades
 
-```
-Você: "Faça login no site X e baixe os últimos 10 relatórios"
-IA: Analisa → Planeja → Executa → Confirma
-```
-
-**Tecnologia:**
-- **🧠 IA (LLMs)**: Interpreta comandos em linguagem natural
-- **🎮 Playwright**: Controla navegador com precisão
-- **🔄 Loop Inteligente**: Analisa → Planeja → Executa → Monitora
-
-## ✨ Funcionalidades para Automatizadores
-
-### 🎯 **Casos de Uso Reais**
-- ✅ **Login Automático**: Acesse qualquer site com credenciais
-- ✅ **Preenchimento de Formulários**: Cadastros, pesquisas, envios automáticos
-- ✅ **Extração de Dados**: Coleta informações de tabelas, listas, relatórios
-- ✅ **Navegação Complexa**: Cliques, rolagem, seleção de menus
-- ✅ **Download de Arquivos**: Baixe documentos, imagens, relatórios
-- ✅ **Monitoramento**: Verifique mudanças em sites automaticamente
-
-### 🛠️ **Recursos Técnicos**
-- ✅ **Zero Programação**: Comandos em português natural
-- ✅ **IA Avançada**: OpenAI GPT, Google Gemini, Anthropic Claude
-- ✅ **Adaptação Inteligente**: Funciona mesmo com mudanças no site
-- ✅ **Screenshots Automáticos**: Captura evidências das ações
-- ✅ **Retry Automático**: Tenta novamente em caso de falha
-- ✅ **Logs Detalhados**: Acompanhe cada ação executada
+- ✅ **Automação Web Inteligente**: Execute tarefas complexas usando linguagem natural
+- ✅ **Biblioteca Browser Use**: Utiliza a ferramenta open source Browser Use
+- ✅ **Múltiplos Modelos de IA**: Suporte para OpenAI, Google Gemini, Anthropic Claude
+- ✅ **Navegação Automática**: O agente navega e interage com sites automaticamente
+- ✅ **Extração de Dados**: Capture informações de páginas web
+- ✅ **Formulários Automáticos**: Preenchimento e envio de formulários
+- ✅ **Screenshots e Análise**: Captura visual do estado da página
+- ✅ **Tratamento de Erros**: Sistema robusto com retry automático
 
 ## 🔧 Pré-requisitos
 
@@ -75,14 +54,14 @@ IA: Analisa → Planeja → Executa → Confirma
 
 ### 1. Clone o Repositório
 
-```bash
+    ```bash
 git clone https://github.com/seu-usuario/web-automation-agent.git
 cd web-automation-agent
-```
+    ```
 
 ### 2. Criar Ambiente Virtual
 
-```bash
+    ```bash
 # Usando uv (Recomendado)
 uv venv --python 3.12
 
@@ -117,7 +96,7 @@ playwright install chromium --with-deps
 
 Crie um arquivo `.env` na raiz do projeto:
 
-```bash
+    ```bash
 # Para Windows
 echo. > .env
 
@@ -172,13 +151,14 @@ if __name__ == "__main__":
 python agente.py
 ```
 
-## 📚 Exemplos Práticos para Automatizadores
+## 📚 Exemplos
 
-### 🔐 **1. Automação de Login e Cadastro**
+### 1. Automação de Login e Cadastro
+
 ```python
 from browser_use import Agent, ChatOpenAI
 
-async def autenticacao_automatica():
+async def login_and_register():
     llm = ChatOpenAI(model="gpt-4o-mini")
     
     task = """
@@ -192,9 +172,10 @@ async def autenticacao_automatica():
     await agent.run()
 ```
 
-### 📊 **2. Extração de Dados em Massa**
+### 2. Extração de Dados
+
 ```python
-async def coletar_dados():
+async def extract_data():
     llm = ChatGoogle(model="gemini-flash-latest")
     
     task = """
@@ -202,7 +183,6 @@ async def coletar_dados():
     - Título dos 5 posts mais votados
     - Número de comentários
     - Pontos de cada post
-    - Salve em arquivo CSV
     """
     
     agent = Agent(task=task, llm=llm)
@@ -210,9 +190,10 @@ async def coletar_dados():
     return result
 ```
 
-### 📝 **3. Preenchimento Automático de Formulários**
+### 3. Preenchimento de Formulários
+
 ```python
-async def preenchimento_automatico():
+async def fill_forms():
     llm = ChatAnthropic(model='claude-3-5-sonnet-20241022')
     
     task = """
@@ -226,79 +207,6 @@ async def preenchimento_automatico():
     agent = Agent(task=task, llm=llm)
     await agent.run()
 ```
-
-### 💼 **4. Automação Empresarial - Relatórios**
-```python
-async def relatorios_automaticos():
-    llm = ChatOpenAI(model="gpt-4o-mini")
-    
-    task = """
-    Sistema ERP - Automação de Relatórios:
-    1. Faça login no sistema ERP
-    2. Navegue até "Relatórios Financeiros"
-    3. Gere relatório do mês anterior
-    4. Baixe em PDF
-    5. Envie por email para: financeiro@empresa.com
-    """
-    
-    agent = Agent(task=task, llm=llm)
-    await agent.run()
-```
-
-### 🛒 **5. Automação de E-commerce**
-```python
-async def monitoramento_precos():
-    llm = ChatGoogle(model="gemini-flash-latest")
-    
-    task = """
-    Monitoramento de Preços:
-    1. Acesse https://mercadolivre.com.br
-    2. Procure por "iPhone 15"
-    3. Ordene por menor preço
-    4. Capture os 10 menores preços
-    5. Salve em planilha Excel
-    6. Envie alerta se preço < R$ 3000
-    """
-    
-    agent = Agent(task=task, llm=llm)
-    await agent.run()
-```
-
-## 🎯 **Casos de Uso para Automatizadores**
-
-### 💼 **Automação Empresarial**
-- **Relatórios Automáticos**: Gere e envie relatórios diários/semanais
-- **Migração de Dados**: Transfira dados entre sistemas
-- **Backup de Informações**: Extraia e salve dados importantes
-- **Monitoramento**: Acompanhe mudanças em sites críticos
-
-### 🛒 **E-commerce e Vendas**
-- **Monitoramento de Preços**: Acompanhe concorrentes
-- **Cadastro de Produtos**: Adicione produtos em massa
-- **Gestão de Estoque**: Atualize disponibilidade automaticamente
-- **Análise de Concorrência**: Colete dados de mercado
-
-### 📊 **Marketing Digital**
-- **Gestão de Redes Sociais**: Publique conteúdo automaticamente
-- **Email Marketing**: Cadastre leads e segmentos
-- **SEO e Analytics**: Monitore rankings e métricas
-- **Lead Generation**: Capture informações de contato
-
-### 🏢 **Administrativo**
-- **Processamento de Documentos**: Preencha formulários em massa
-- **Integração de Sistemas**: Conecte APIs e bancos de dados
-- **Gestão de Clientes**: Atualize informações automaticamente
-- **Compliance**: Execute verificações e auditorias
-
-## 💡 **Vantagens para Automatizadores**
-
-| **Tradicional** | **Com IA** |
-|---|---|
-| ❌ Código fixo | ✅ Linguagem natural |
-| ❌ Quebra com mudanças | ✅ Adaptação automática |
-| ❌ Manutenção complexa | ✅ Autocorreção |
-| ❌ Limitado a sites específicos | ✅ Funciona em qualquer site |
-| ❌ Tempo de desenvolvimento alto | ✅ Implementação rápida |
 
 ## 📁 Estrutura do Projeto
 
