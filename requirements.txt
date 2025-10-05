@@ -1,0 +1,26 @@
+# Browser Use - Dependências do Projeto
+# Instalar com: pip install -r requirements.txt
+
+# Framework principal de automação web com IA
+browser-use>=1.0.0
+
+# Gerenciamento de variáveis de ambiente
+python-dotenv>=1.0.0
+
+# Automação de navegador (instalado automaticamente com browser-use)
+playwright>=1.40.0
+
+# Clientes para modelos de IA (opcionais - escolha um ou mais)
+
+# OpenAI
+openai>=1.0.0
+
+# Google Gemini
+google-generativeai>=0.3.0
+
+# Anthropic Claude
+anthropic>=0.7.0
+
+# Dependências adicionais úteis
+requests>=2.31.0
+asyncio-throttle>=1.0.2
